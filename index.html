@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio ของนายฐาปนพงศ์ วงศ์ธรรม — Full-Stack Web Developer ผู้พัฒนาระบบองค์กรด้วย Laravel, React และ Microservices">
+  <meta name="theme-color" content="#070b16">
+  <meta property="og:title" content="นายฐาปนพงศ์ วงศ์ธรรม — Full-Stack Web Developer Portfolio">
+  <meta property="og:description" content="รวมผลงานระบบองค์กร HR, IT Asset, Maintenance, GHG, Commerce, Agriculture และ Central Authentication">
+  <meta property="og:image" content="assets/project-hr-center.webp">
+  <title>นายฐาปนพงศ์ วงศ์ธรรม — Full-Stack Developer Portfolio</title>
+  <link rel="icon" href="assets/isanpalm-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Thai:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">ข้ามไปยังเนื้อหา</a>
+  <div class="page-glow glow-one" aria-hidden="true"></div>
+  <div class="page-glow glow-two" aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <div class="container nav-shell">
+      <a class="brand" href="#home" aria-label="กลับไปด้านบน">
+        <span class="brand-mark">TW</span>
+        <span class="brand-text">
+          <strong>Thapanaphong</strong>
+          <small>Portfolio</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="เมนูหลัก">
+        <a href="#profile">Profile</a>
+        <a href="#featured">Case Study</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="สลับธีมสว่างและมืด">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <a class="nav-cta" href="#projects">ดูผลงาน</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-label="เปิดเมนู" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" data-mobile-nav aria-label="เมนูมือถือ">
+      <a href="#profile">Profile</a>
+      <a href="#featured">Case Study</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-grid container">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            Available for enterprise web systems
+          </div>
+          <h1>
+            สวัสดีครับ ผม<br>
+            <span class="gradient-text">นายฐาปนพงศ์ วงศ์ธรรม</span>
+          </h1>
+          <p class="hero-role">
+            <span>Full-Stack Web Developer</span>
+            <span class="role-divider"></span>
+            <span id="rotating-role">Laravel + React Specialist</span>
+          </p>
+          <p class="hero-description">
+            ออกแบบและพัฒนาเว็บแอปพลิเคชันสำหรับองค์กรครบวงจร ตั้งแต่ระบบยืนยันตัวตนกลาง
+            สิทธิ์การใช้งาน ฐานข้อมูล API Dashboard และ workflow ที่พร้อมขยายต่อในอนาคต
+          </p>
+          <div class="hero-actions">
+            <a class="button primary magnetic" href="#projects">สำรวจผลงาน</a>
+            <a class="button secondary magnetic" href="#profile">ดู Web Profile</a>
+            <button class="button ghost" type="button" data-print>พิมพ์ / บันทึก PDF</button>
+          </div>
+          <div class="hero-note">
+            <span class="note-icon">13+</span>
+            <span>โปรเจกต์จากโฟลเดอร์ <strong>Desktop/work</strong> ถูกจัดเรียงเป็นเรื่องราวเชิงธุรกิจ พร้อมรายละเอียดเชิงเทคนิค</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-1" aria-label="โปรไฟล์ของนายฐาปนพงศ์ วงศ์ธรรม">
+          <div class="profile-orbit" aria-hidden="true"></div>
+          <article class="profile-card glass-card">
+            <div class="profile-card-top">
+              <span class="status-badge">Open to work</span>
+              <span class="profile-index">DEV/2026</span>
+            </div>
+            <div class="profile-photo-wrap">
+              <img src="assets/profile.webp" alt="รูปโปรไฟล์ของนายฐาปนพงศ์ วงศ์ธรรม" class="profile-photo">
+            </div>
+            <div class="profile-card-body">
+              <h2>นายฐาปนพงศ์ วงศ์ธรรม</h2>
+              <p>Enterprise Full-Stack Developer</p>
+              <div class="mini-tags">
+                <span>Laravel</span><span>React</span><span>SSO</span><span>API</span>
+              </div>
+            </div>
+          </article>
+          <div class="floating-chip chip-one">Central Auth</div>
+          <div class="floating-chip chip-two">Business Workflow</div>
+          <div class="floating-chip chip-three">Dashboard UX</div>
+        </div>
+      </div>
+
+      <div class="container stats-strip reveal delay-2" data-stats></div>
+    </section>
+
+    <section class="section profile-section" id="profile">
+      <div class="container section-heading reveal">
+        <span class="section-kicker">Web Profile</span>
+        <h2>โปรไฟล์มุมมองแบบนักพัฒนาระบบองค์กร</h2>
+        <p>สรุปตัวตน ความเชี่ยวชาญ และวิธีคิดในการทำระบบจากผลงานจริง</p>
+      </div>
+
+      <div class="container profile-layout">
+        <article class="about-card glass-card reveal">
+          <div class="about-image">
+            <img src="assets/profile.webp" alt="นายฐาปนพงศ์ วงศ์ธรรม">
+          </div>
+          <div class="about-content">
+            <span class="availability">พร้อมรับงานพัฒนาระบบ</span>
+            <h3>นายฐาปนพงศ์ วงศ์ธรรม</h3>
+            <p class="latin-name">Thapanaphong Wongtham</p>
+            <p class="bio" data-profile-bio></p>
+            <div class="profile-details">
+              <div><span>ตำแหน่ง</span><strong>Full-Stack Web Developer</strong></div>
+              <div><span>ความเชี่ยวชาญ</span><strong>Laravel, React, System Design</strong></div>
+              <div><span>พื้นที่</span><strong>สกลนคร, ประเทศไทย</strong></div>
+              <div><span>โฟกัส</span><strong>Enterprise Internal Systems</strong></div>
+            </div>
+          </div>
+        </article>
+
+        <div class="profile-side">
+          <article class="mission-card glass-card reveal delay-1">
+            <span class="card-label">Mission</span>
+            <h3 data-profile-mission></h3>
+            <div class="organization-row">
+              <img src="assets/isanpalm-logo.png" alt="Isanpalm logo">
+              <div>
+                <strong>Enterprise ecosystem mindset</strong>
+                <p>ออกแบบระบบให้ทำงานร่วมกันเป็นเครือข่าย ไม่ใช่แค่เว็บแอปเดี่ยว</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="highlights-card glass-card reveal delay-2">
+            <span class="card-label">Core Strengths</span>
+            <ul class="check-list" data-highlights></ul>
+          </article>
+          <article class="highlights-card glass-card reveal delay-3">
+            <span class="card-label">Education</span>
+            <div class="education-list" data-education></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section featured-section" id="featured">
+      <div class="container section-heading reveal">
+        <span class="section-kicker">Featured Case Study</span>
+        <h2>จากหลายระบบ สู่ Enterprise Ecosystem เดียว</h2>
+        <p>ตัวอย่างสถาปัตยกรรมที่เชื่อม authentication, business services และหน้าจอผู้ใช้เข้าด้วยกัน</p>
+      </div>
+
+      <div class="container case-study glass-card reveal">
+        <div class="case-media">
+          <img src="assets/project-hr-center.webp" alt="ภาพตัวอย่างหน้าจอ HR-CENTER 4.0">
+          <div class="media-caption">HR-CENTER 4.0 — Permission management screen</div>
+        </div>
+        <div class="case-content">
+          <span class="card-label">Architecture Highlight</span>
+          <h3>Centralized identity + distributed business modules</h3>
+          <p>
+            ผลงานในโฟลเดอร์งานไม่ได้เป็นเพียงเว็บแยกกันหลายตัว แต่ค่อย ๆ พัฒนาเป็นระบบนิเวศที่มี
+            MainCore, AuthService, Business Services และ React frontend ใช้สัญญาการเชื่อมต่อร่วมกัน
+          </p>
+          <div class="architecture-flow" aria-label="แผนภาพสถาปัตยกรรมระบบ">
+            <div class="flow-node">React Portal</div>
+            <div class="flow-line"></div>
+            <div class="flow-node primary-node">MainCore API</div>
+            <div class="flow-line"></div>
+            <div class="flow-node">AuthService</div>
+            <div class="flow-branches">
+              <span>HR</span><span>ITE</span><span>Maintenance</span><span>QMR</span><span>AGR</span>
+            </div>
+          </div>
+          <div class="case-points">
+            <div><strong>Security</strong><span>HttpOnly Cookie, CSRF, introspection, permission naming</span></div>
+            <div><strong>Scalability</strong><span>เพิ่ม business service ใหม่ได้ด้วย contract เดิม</span></div>
+            <div><strong>Maintainability</strong><span>เอกสาร migration, security checklist และ module guide</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container section-heading reveal">
+        <span class="section-kicker">Selected Work</span>
+        <h2>ผลงานทั้งหมดจาก Desktop/work</h2>
+        <p>จัดกลุ่มตามประเภทงาน พร้อมรายละเอียดเชิงระบบ เทคโนโลยี และผลลัพธ์ของแต่ละโปรเจกต์</p>
+      </div>
+
+      <div class="container project-toolbar reveal">
+        <div class="filter-group" data-filters aria-label="ตัวกรองโปรเจกต์"></div>
+        <label class="search-box">
+          <span>ค้นหา</span>
+          <input type="search" data-search placeholder="เช่น HR, SSO, Laravel, GHG">
+        </label>
+      </div>
+
+      <div class="container projects-grid" data-projects></div>
+      <div class="container empty-state" data-empty hidden>
+        <strong>ไม่พบโปรเจกต์ที่ตรงกับคำค้นหา</strong>
+        <p>ลองใช้คำว่า Laravel, React, HR, Commerce หรือ Auth</p>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container section-heading reveal">
+        <span class="section-kicker">Capability Map</span>
+        <h2>ทักษะที่ใช้สร้างผลงานจริง</h2>
+        <p>ไม่ใช่แค่รายการเครื่องมือ แต่เป็นความสามารถที่ปรากฏในแต่ละระบบ</p>
+      </div>
+      <div class="container skills-grid" data-skills></div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="container section-heading reveal">
+        <span class="section-kicker">Development Journey</span>
+        <h2>เส้นทางการพัฒนาจากเว็บเดี่ยวสู่ระบบนิเวศ</h2>
+      </div>
+      <div class="container timeline" data-timeline></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy reveal">
+          <span class="section-kicker">Contact</span>
+          <h2>พร้อมคุยเรื่องระบบที่อยากทำให้เกิดจริง</h2>
+          <p>
+            หากต้องการพัฒนาระบบภายในองค์กร ปรับปรุง workflow หรือออกแบบแพลตฟอร์มที่เชื่อมหลายระบบ
+            สามารถติดต่อได้โดยตรงผ่านอีเมล โทรศัพท์ หรือ GitHub พร้อมดูรายละเอียด resume จาก Canva ได้ในปุ่มด้านขวา
+          </p>
+          <div class="contact-note" data-contact-note></div>
+        </div>
+        <article class="contact-card glass-card reveal delay-1">
+          <div class="contact-profile">
+            <img class="contact-avatar-img" src="assets/profile.webp" alt="รูปนายฐาปนพงศ์ วงศ์ธรรม">
+            <div>
+              <h3>นายฐาปนพงศ์ วงศ์ธรรม</h3>
+              <p>Full-Stack Web Developer</p>
+            </div>
+          </div>
+          <div class="contact-list" data-contact-list></div>
+          <div class="contact-actions">
+            <a class="button primary" data-mail-link href="mailto:makkiicc1999@gmail.com">ส่งอีเมล</a>
+            <button class="button secondary" type="button" data-copy-email>คัดลอกอีเมล</button>
+            <a class="button ghost" href="https://github.com/MAxkiEe" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button ghost" href="https://www.canva.com/design/DAE8kWoBDkE/vVEi-wU88tC6DsTWmUu2Ug/view" target="_blank" rel="noreferrer">Resume Canva</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Thapanaphong Wongtham Portfolio</strong>
+        <p>Designed as a static web profile from real projects in Desktop/work</p>
+      </div>
+      <a href="#home">กลับขึ้นด้านบน</a>
+    </div>
+  </footer>
+
+  <div class="project-modal" data-modal hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <article class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" data-modal-close aria-label="ปิดรายละเอียด">×</button>
+      <div class="modal-content" data-modal-content></div>
+    </article>
+  </div>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+</body>
+</html>
